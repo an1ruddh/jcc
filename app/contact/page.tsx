@@ -52,6 +52,15 @@ export default function ContactPage() {
                 </div>
                 <div className="flex gap-3">
                   <div className="w-10 h-10 bg-primary-50 rounded-lg flex items-center justify-center shrink-0">
+                    <MapPin size={18} className="text-primary-700" />
+                  </div>
+                  <div>
+                    <div className="text-xs text-gray-400 tracking-widest uppercase mb-1">Areas We Serve</div>
+                    <p className="text-sm text-gray-700 leading-relaxed">Jaipur, Jhotwara, Mansarovar, Khatipura, Vaishali Nagar and Hanuman Nagar Extension</p>
+                  </div>
+                </div>
+                <div className="flex gap-3">
+                  <div className="w-10 h-10 bg-primary-50 rounded-lg flex items-center justify-center shrink-0">
                     <Clock size={18} className="text-primary-700" />
                   </div>
                   <div>
