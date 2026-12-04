@@ -57,6 +57,7 @@ export default function ContactPage() {
                   <div>
                     <div className="text-xs text-gray-400 tracking-widest uppercase mb-1">Areas We Serve</div>
                     <p className="text-sm text-gray-700 leading-relaxed">Jaipur, Jhotwara, Mansarovar, Khatipura, Vaishali Nagar and Hanuman Nagar Extension</p>
+                    <p className="text-sm text-gray-500 leading-relaxed mt-2">Serving Jaipur and Rajasthan, including Jhotwara, Vaishali Nagar, Sirsi Road, Kalwar Road, Khatipura and Panchyawala.</p>
                   </div>
                 </div>
                 <div className="flex gap-3">
