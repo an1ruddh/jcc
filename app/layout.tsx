@@ -55,7 +55,7 @@ const structuredData = {
       hasMap: "https://www.google.com/maps?cid=1943939774242178238",
       medicalSpecialty: "Cardiology",
       openingHoursSpecification: [
-        { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "09:00", closes: "18:00" },
+        { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "08:00", closes: "22:00" },
       ],
       priceRange: "₹₹",
       image: "https://jaipurcardiaccentre.com/doctor-photo.jpg",
