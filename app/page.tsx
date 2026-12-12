@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "What are the clinic timings?",
-    a: "The clinic is open from 9:00 AM to 6:00 PM, all seven days of the week.",
+    a: "The clinic is open from 8:00 AM to 10:00 PM, all seven days of the week.",
   },
   {
     q: "How do I book an appointment?",
