@@ -19,7 +19,7 @@ export const testPages: TestPage[] = [
     title: "ECG Test in Jaipur (Electrocardiogram)",
     metaTitle: "ECG Test in Hanuman Nagar, Jaipur",
     metaDescription:
-      "ECG (electrocardiogram) test done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Quick, painless recording of the heart's electrical activity. Open 9 am to 6 pm, all days. Call +91 8107667788.",
+      "ECG (electrocardiogram) test done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Quick, painless recording of the heart's electrical activity. Open 8 am to 10 pm, all days. Call +91 8107667788.",
     intro:
       "An ECG (electrocardiogram) records the electrical activity of the heart. It is often the first heart test a doctor orders, and it is done right here at Jaipur Cardiac Centre, Hanuman Nagar.",
     whatItIs:
@@ -47,7 +47,7 @@ export const testPages: TestPage[] = [
     title: "2D Echocardiography in Jaipur (2D Echo)",
     metaTitle: "2D Echo Test in Hanuman Nagar, Jaipur",
     metaDescription:
-      "2D echocardiography (ultrasound of the heart) with Doppler, done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Open 9 am to 6 pm, all days. Call +91 8107667788.",
+      "2D echocardiography (ultrasound of the heart) with Doppler, done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Open 8 am to 10 pm, all days. Call +91 8107667788.",
     intro:
       "A 2D echocardiogram uses ultrasound to create moving pictures of the heart. It is done right here at Jaipur Cardiac Centre, Hanuman Nagar.",
     whatItIs:
@@ -72,7 +72,7 @@ export const testPages: TestPage[] = [
     title: "TMT Test in Jaipur (Treadmill Stress Test)",
     metaTitle: "TMT (Treadmill Test) in Hanuman Nagar, Jaipur",
     metaDescription:
-      "Treadmill stress test (TMT) done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. ECG and blood pressure monitored during exercise. Open 9 am to 6 pm, all days. Call +91 8107667788.",
+      "Treadmill stress test (TMT) done at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. ECG and blood pressure monitored during exercise. Open 8 am to 10 pm, all days. Call +91 8107667788.",
     intro:
       "A treadmill test (TMT) records how the heart responds to exercise. It is done right here at Jaipur Cardiac Centre, Hanuman Nagar.",
     whatItIs:
@@ -98,7 +98,7 @@ export const testPages: TestPage[] = [
     title: "Holter Monitoring in Jaipur",
     metaTitle: "Holter Monitoring in Hanuman Nagar, Jaipur",
     metaDescription:
-      "Holter monitoring (continuous ECG, usually 24 to 48 hours) fitted at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Open 9 am to 6 pm, all days. Call +91 8107667788.",
+      "Holter monitoring (continuous ECG, usually 24 to 48 hours) fitted at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur. Open 8 am to 10 pm, all days. Call +91 8107667788.",
     intro:
       "A Holter monitor records the heart's rhythm continuously as you go about your day. Fitting and collection are done at Jaipur Cardiac Centre, Hanuman Nagar.",
     whatItIs:
