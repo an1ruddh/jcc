@@ -8,9 +8,9 @@ export const siteConfig = {
   email: "jaipurcardiaccentre@gmail.com",
   address: "52 Janak Marg, Hanuman Nagar Extension, Jaipur, Rajasthan 302012",
   hours: {
-    weekdays: "9:00 AM – 6:00 PM",
-    saturday: "9:00 AM – 6:00 PM",
-    sunday: "9:00 AM – 6:00 PM",
+    weekdays: "8:00 AM – 10:00 PM",
+    saturday: "8:00 AM – 10:00 PM",
+    sunday: "8:00 AM – 10:00 PM",
   },
   stats: [
     { value: "25+", label: "Years Experience" },
