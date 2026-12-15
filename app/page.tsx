@@ -13,16 +13,16 @@ import { ProcedureGallery } from "@/components/ProcedureGallery";
 import { VideoSection } from "@/components/VideoSection";
 
 export const metadata: Metadata = {
-  title: "Cardiologist in Jaipur | Dr. Raghvendra Choudhary | Jaipur Cardiac Centre",
-  description: "Jaipur Cardiac Centre — Dr. Raghvendra Choudhary, DM Cardiology with 25+ years experience & 15,000+ angioplasties. Book appointment: +91 8107667788.",
+  title: "Cardiologist in Jaipur | Dr. Raghvendra Choudhary | Jaipur Cardiac & Physio Centre",
+  description: "Jaipur Cardiac & Physio Centre — Dr. Raghvendra Choudhary, DM Cardiology with 25+ years experience & 15,000+ angioplasties. Book appointment: +91 8107667788.",
   alternates: { canonical: "https://jaipurcardiaccentre.com" },
 };
 
 
 const faqs = [
   {
-    q: "Where is Jaipur Cardiac Centre located?",
-    a: "Jaipur Cardiac Centre is at 52 Janak Marg, Hanuman Nagar Extension, Jaipur, Rajasthan 302012.",
+    q: "Where is Jaipur Cardiac & Physio Centre located?",
+    a: "Jaipur Cardiac & Physio Centre is at 52 Janak Marg, Hanuman Nagar Extension, Jaipur, Rajasthan 302012.",
   },
   {
     q: "What are the clinic timings?",
@@ -51,6 +51,17 @@ const faqLd = {
     acceptedAnswer: { "@type": "Answer", text: f.a },
   })),
 };
+
+const physiotherapyList = [
+  "Cardiopulmonary Rehabilitation",
+  "Geriatric Rehabilitation",
+  "Orthopedic Rehabilitation",
+  "Post-Surgical Rehabilitation",
+  "Pain Management",
+  "Injury Rehabilitation",
+  "Mobility and Strength Training",
+  "Lifestyle and Functional Rehab",
+];
 
 const conditionIcons: Record<string, React.ReactNode> = {
   HeartPulse: <HeartPulse size={32} className="text-crimson-600" />,
@@ -110,7 +121,7 @@ export default function HomePage() {
             <div className="relative max-w-md mx-auto">
               <Image
                 src="/doctor-photo.jpg"
-                alt="Dr. Raghvendra Choudhary, cardiologist at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur"
+                alt="Dr. Raghvendra Choudhary, cardiologist at Jaipur Cardiac & Physio Centre, Hanuman Nagar, Jaipur"
                 width={600}
                 height={700}
                 className="w-full h-auto rounded-2xl"
@@ -197,6 +208,34 @@ export default function HomePage() {
           </p>
         </div>
         <ProcedureGallery />
+      </section>
+
+      {/* ── PHYSIOTHERAPY ── */}
+      <section className="section-container py-16">
+        <div className="bg-white rounded-2xl border border-gray-200 p-7 md:p-9">
+          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-5 mb-7">
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-2">Physiotherapy &amp; Cardiac Rehabilitation</h2>
+              <p className="text-sm text-gray-600 leading-relaxed max-w-2xl">
+                Physiotherapy runs alongside the cardiology work at the same clinic in Hanuman Nagar,
+                with two consultant physiotherapists. After a heart attack, angioplasty or heart surgery,
+                the physiotherapist plans the exercise progression while Dr. Choudhary looks after the
+                medical side. Orthopaedic, geriatric and post-surgical rehabilitation are offered too.
+              </p>
+            </div>
+            <Link href="/physiotherapy"
+              className="inline-flex items-center justify-center gap-2 bg-primary-800 hover:bg-primary-900 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors shrink-0">
+              Physiotherapy services <ArrowRight size={15} />
+            </Link>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {physiotherapyList.map((item) => (
+              <div key={item} className="border border-gray-200 rounded-xl p-4">
+                <p className="text-sm font-semibold text-primary-900 leading-snug">{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ── VIDEO SECTION ── */}
