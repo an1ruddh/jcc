@@ -164,6 +164,10 @@ export default function HomePage() {
               <Link href="/services/holter-monitoring" className="text-primary-700 underline underline-offset-2 hover:text-primary-900">Holter monitoring</Link>, or see{" "}
               <Link href="/services" className="text-primary-700 underline underline-offset-2 hover:text-primary-900">all cardiac services and tests</Link>
             </p>
+            <p className="mt-3 text-sm text-gray-600">
+              Physiotherapy and cardiac rehabilitation are also available at the clinic:{" "}
+              <Link href="/physiotherapy" className="text-primary-700 underline underline-offset-2 hover:text-primary-900">physiotherapy services</Link>
+            </p>
           </div>
 
           {/* Treatments */}
