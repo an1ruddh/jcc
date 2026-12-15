@@ -98,7 +98,7 @@ export default function ContactPage() {
             <div className="bg-white rounded-2xl border border-gray-200 p-6 md:p-8">
               <h2 className="text-xl md:text-2xl font-bold text-primary-900 mb-3">Call or WhatsApp to book</h2>
               <p className="text-gray-600 text-sm leading-relaxed mb-6">
-                Contact Jaipur Cardiac Centre on {siteConfig.phone1} to request an appointment.
+                Contact Jaipur Cardiac & Physio Centre on {siteConfig.phone1} to request an appointment.
                 Your appointment is confirmed when the clinic confirms the date and time.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
@@ -127,7 +127,7 @@ export default function ContactPage() {
               Open in Maps →
             </a>
           </div>
-          <iframe title="Jaipur Cardiac Centre — Google Maps"
+          <iframe title="Jaipur Cardiac & Physio Centre — Google Maps"
             src="https://www.google.com/maps?cid=1943939774242178238&output=embed&z=15"
             width="100%" height="360" style={{ border: 0 }} allowFullScreen loading="lazy"
             referrerPolicy="no-referrer-when-downgrade" />
