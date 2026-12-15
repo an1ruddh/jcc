@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Physiotherapy in Hanuman Nagar, Jaipur",
   description:
-    "Physiotherapy at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur: cardiopulmonary rehabilitation, orthopaedic, geriatric, post-surgical, pain and injury rehabilitation. Two consultant physiotherapists. Open 8 am to 10 pm, all days. Call +91 8107667788.",
+    "Physiotherapy at Jaipur Cardiac & Physio Centre, Hanuman Nagar, Jaipur: cardiopulmonary rehabilitation, orthopaedic, geriatric, post-surgical, pain and injury rehabilitation. Two consultant physiotherapists. Open 8 am to 10 pm, all days. Call +91 8107667788.",
   alternates: { canonical: "https://jaipurcardiaccentre.com/physiotherapy" },
 };
 
@@ -64,7 +64,7 @@ export default function PhysiotherapyPage() {
     "@type": "MedicalWebPage",
     name: "Physiotherapy in Hanuman Nagar, Jaipur",
     description:
-      "Physiotherapy at Jaipur Cardiac Centre, Hanuman Nagar, Jaipur: cardiopulmonary rehabilitation, orthopaedic, geriatric, post-surgical, pain and injury rehabilitation.",
+      "Physiotherapy at Jaipur Cardiac & Physio Centre, Hanuman Nagar, Jaipur: cardiopulmonary rehabilitation, orthopaedic, geriatric, post-surgical, pain and injury rehabilitation.",
     url: "https://jaipurcardiaccentre.com/physiotherapy",
     about: { "@type": "MedicalTherapy", name: "Physiotherapy" },
     provider: { "@id": "https://jaipurcardiaccentre.com/#business" },
@@ -82,7 +82,7 @@ export default function PhysiotherapyPage() {
           </Link>
           <h1 className="text-3xl md:text-5xl font-bold text-primary-900 mb-4">Physiotherapy in Jaipur</h1>
           <p className="text-gray-700 max-w-2xl text-sm md:text-base leading-relaxed">
-            Physiotherapy at Jaipur Cardiac Centre covers recovery after a heart attack or surgery,
+            Physiotherapy at Jaipur Cardiac & Physio Centre covers recovery after a heart attack or surgery,
             long-term heart and lung conditions, and everyday joint, muscle and mobility problems.
             It is done at the same clinic as the cardiology work, in Hanuman Nagar Extension.
           </p>
@@ -93,9 +93,9 @@ export default function PhysiotherapyPage() {
       <section className="section-container py-10 md:py-14">
         <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-4">Physiotherapy alongside your heart care</h2>
         <p className="text-gray-700 leading-relaxed max-w-3xl mb-4">
-          Jaipur Cardiac Centre has always offered physiotherapy alongside its cardiology work - the
-          clinic&apos;s own letterhead reads Cardiac and Physio Center. Both run from the same address,
-          so a patient can have cardiac follow-up and a rehabilitation programme in one place.
+          Physiotherapy runs alongside the cardiology work at the clinic, and the name now says so. Both
+          run from the same address in Hanuman Nagar Extension, so a patient can have cardiac follow-up
+          and a rehabilitation programme in one place.
         </p>
         <p className="text-gray-700 leading-relaxed max-w-3xl mb-4">
           Cardiac rehabilitation is where the two meet. After a heart attack, angioplasty or bypass
