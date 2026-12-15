@@ -29,7 +29,8 @@ export function Footer() {
             <h3 className="text-sm font-bold mb-4">Quick Links</h3>
             <ul className="space-y-2.5 text-sm">
               {[["Home", "/"], ["About Doctor", "/about"], ["Services", "/services"],
-                ["Testimonials", "/testimonials"], ["Blog", "/blog"], ["Contact", "/contact"]].map(([label, href]) => (
+                ["Physiotherapy", "/physiotherapy"], ["Testimonials", "/testimonials"],
+                ["Blog", "/blog"], ["Contact", "/contact"]].map(([label, href]) => (
                 <li key={href}>
                   <Link href={href} className="text-primary-200 hover:text-white transition-colors">{label}</Link>
                 </li>
@@ -58,6 +59,7 @@ export function Footer() {
                 <Phone size={14} className="text-crimson-400 shrink-0" />
                 <div>
                   <a href={`tel:${siteConfig.phone1}`} className="text-primary-200 hover:text-white block">{siteConfig.phone1}</a>
+                  <a href={`tel:${siteConfig.phone2}`} className="text-primary-200 hover:text-white block">{siteConfig.phone2}</a>
                 </div>
               </li>
               <li className="flex gap-3 items-center">
