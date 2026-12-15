@@ -4,7 +4,7 @@ import { doctorProfile, siteConfig } from "@/lib/data";
 import Image from "next/image";
 export const metadata: Metadata = {
   title: "Dr. Raghvendra Choudhary – DM Cardiology | About",
-  description: "Dr. Raghvendra Choudhary — DM Cardiology, SMS Medical College. 25+ years of practice and 15,000+ angioplasties. Senior Interventional Cardiologist at Jaipur Cardiac Centre, Jaipur.",
+  description: "Dr. Raghvendra Choudhary — DM Cardiology, SMS Medical College. 25+ years of practice and 15,000+ angioplasties. Senior Interventional Cardiologist at Jaipur Cardiac & Physio Centre, Jaipur.",
   alternates: { canonical: "https://jaipurcardiaccentre.com/about" },
 };
 
