@@ -5,6 +5,7 @@ export const siteConfig = {
   description:
     "Jaipur's leading cardiologist with 25+ years of experience, 15,000+ cardiac cases, and 15,000+ successful angioplasties. DM Cardiology from SMS Medical College.",
   phone1: "+91 8107667788",
+  phone2: "+91 9782018080",
   email: "jaipurcardiaccentre@gmail.com",
   address: "52 Janak Marg, Hanuman Nagar Extension, Jaipur, Rajasthan 302012",
   hours: {
