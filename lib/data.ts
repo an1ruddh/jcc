@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Jaipur Cardiac Centre",
+  name: "Jaipur Cardiac & Physio Centre",
   doctor: "Dr. Raghvendra Choudhary",
   tagline: "Expert Cardiac Care You Can Trust",
   description:
@@ -252,7 +252,7 @@ export const doctorProfile = {
     { year: "1999", event: "MBBS – SMS Medical College, Jaipur" },
     { year: "2002", event: "MD Medicine – SMS Medical College, Jaipur" },
     { year: "2005", event: "DM Cardiology – SMS Medical College, Jaipur" },
-    { year: "2005", event: "Founded Jaipur Cardiac Centre" },
+    { year: "2005", event: "Founded Jaipur Cardiac & Physio Centre" },
     { year: "Milestone", event: "15,000+ Angioplasties Performed" },
   ],
 };
