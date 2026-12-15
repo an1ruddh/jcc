@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services/2d-echo`, changeFrequency: "monthly" as const, priority: 0.7 },
     { url: `${baseUrl}/services/tmt-test`, changeFrequency: "monthly" as const, priority: 0.7 },
     { url: `${baseUrl}/services/holter-monitoring`, changeFrequency: "monthly" as const, priority: 0.7 },
+    { url: `${baseUrl}/physiotherapy`, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/testimonials`, changeFrequency: "monthly" as const, priority: 0.7 },
     { url: `${baseUrl}/blog`, changeFrequency: "weekly" as const, priority: 0.8 },
     { url: `${baseUrl}/contact`, changeFrequency: "yearly" as const, priority: 0.8 },
