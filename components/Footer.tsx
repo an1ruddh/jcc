@@ -15,7 +15,7 @@ export function Footer() {
                 <Heart size={16} className="text-white" fill="white" />
               </div>
               <div className="font-bold text-sm">
-                Jaipur <span className="text-crimson-400">Cardiac Centre</span>
+                Jaipur <span className="text-crimson-400">Cardiac &amp; Physio Centre</span>
               </div>
             </div>
             <p className="text-sm text-primary-200 leading-relaxed">
@@ -75,7 +75,7 @@ export function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-primary-300">
-          <p>© {new Date().getFullYear()} Jaipur Cardiac Centre. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Jaipur Cardiac & Physio Centre. All rights reserved.</p>
           <p>Comprehensive Heart Care in Rajasthan</p>
         </div>
       </div>
