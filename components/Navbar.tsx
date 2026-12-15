@@ -44,8 +44,8 @@ export function Navbar() {
               <Heart size={20} className="text-white" fill="white" />
             </div>
             <div className="leading-tight">
-              <div className="font-bold text-sm sm:text-base">
-                <span className="text-primary-800">Jaipur</span> <span className="text-crimson-600">Cardiac Centre</span>
+              <div className="font-bold text-[13px] sm:text-base">
+                <span className="text-primary-800">Jaipur</span> <span className="text-crimson-600">Cardiac &amp; Physio Centre</span>
               </div>
               <div className="text-[10px] sm:text-xs text-gray-500 hidden sm:block">Comprehensive Heart Care</div>
             </div>
