@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
 import { services, siteConfig } from "@/lib/data";
 
@@ -46,6 +47,23 @@ export default function ServicesPage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Physiotherapy */}
+      <section className="section-container pb-12 md:pb-16">
+        <div className="bg-white rounded-2xl border border-gray-200 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 className="font-bold text-primary-900 text-lg leading-snug">Physiotherapy and rehabilitation</h2>
+            <p className="text-sm text-gray-600 leading-relaxed mt-1 max-w-2xl">
+              Cardiopulmonary, orthopaedic, geriatric, post-surgical, pain and injury
+              rehabilitation at the same clinic, with two consultant physiotherapists.
+            </p>
+          </div>
+          <Link href="/physiotherapy"
+            className="text-sm text-crimson-600 font-medium flex items-center gap-1 hover:text-crimson-700 transition-colors shrink-0">
+            Physiotherapy services <ArrowRight size={14} />
+          </Link>
         </div>
       </section>
 
